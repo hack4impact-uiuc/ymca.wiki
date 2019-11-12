@@ -1,0 +1,1 @@
+This is how an admin user would use the application
