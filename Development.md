@@ -1,0 +1,1 @@
+This application is built with a `client` directory containing the frontend, and `api` directory containing the backend.
