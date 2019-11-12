@@ -1,0 +1,1 @@
+Within our `client` directory, there are two directories - `public` and `src`.
