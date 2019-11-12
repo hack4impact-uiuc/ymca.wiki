@@ -1,0 +1,1 @@
+This is how a public user would use the application
