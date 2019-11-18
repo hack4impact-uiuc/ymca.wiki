@@ -3,7 +3,7 @@
   * [Public User Walkthrough](https://github.com/hack4impact-uiuc/ymca/wiki/Usage-:-Public-User-Walkthrough)
   * [Admin User Walkthrough](https://github.com/hack4impact-uiuc/ymca/wiki/Usage-:-Admin-User-Walkthrough)
 * [Development](https://github.com/hack4impact-uiuc/ymca/wiki/Development)
-  * [Frontend Development](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+  * [Frontend Development](https://github.com/hack4impact-uiuc/ymca/wiki/Development-:-Frontend-Development)
     * [Structure](https://github.com/hack4impact-uiuc/ymca/wiki/Development-:-Frontend-Development-:-Structure)
     * [Components](https://github.com/hack4impact-uiuc/ymca/wiki/Development-:-Frontend-Development-:-Components)
     * [Styling](https://github.com/hack4impact-uiuc/ymca/wiki/Development-:-Frontend-Development-:-Styling)
